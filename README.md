@@ -28,7 +28,7 @@ Telegram-бот, который автоматически отслеживае�
 ## Установка и запуск
 
 bash
-git clone https://github.com/твой_username/Freelance-Parser-Bot.git
+git clone https://github.com/st0n1x/Freelance-Parser-Bot.git
 cd Freelance-Parser-Bot
 
 python -m venv venv
