@@ -1,0 +1,11 @@
+*.db
+.venv/
+__pycache__
+*.pyc
+chromedriver.exe
+.env
+build/
+dist/
+*.spec
+hidden_imports.txt
+.vscode
